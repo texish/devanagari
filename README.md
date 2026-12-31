@@ -12,7 +12,7 @@ Add it to a project:
 
 and name it in the document:
 
-    \typeface{devanagari}
+    \setmainfont{Noto Serif Devanagari}
 
 The Regular and Bold files were made from the variable font `NotoSerifDevanagari` with fontTools, at weights 400 and 700.
 
